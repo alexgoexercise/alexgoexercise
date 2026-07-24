@@ -13,5 +13,5 @@
 </a>
 
 <a href="https://www.instagram.com/alex_go_sleep?igsh=enNuNmljNzJmcmZo">
-      <img src = "https://github.com/Mayur-Pagote/README_Design_Kit/blob/main/public/Assets/instagram-1.webp" width="100">
+      <img src = "https://github.com/Mayur-Pagote/README_Design_Kit/blob/main/public/Assets/instagram.gif" width="100">
 </a>
